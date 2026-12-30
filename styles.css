@@ -252,3 +252,7 @@ button:focus-visible {
 .privacy p{margin:0 0 6px;font-size:13px;color:var(--muted)}
 .privacy p:last-child{margin-bottom:0}
 .privacy b{color:var(--ink)}
+
+/* لينكات واضحة في الوضعين */
+a{color:var(--brand); text-underline-offset:2px}
+a:focus-visible{outline:3px solid var(--brand); outline-offset:2px}
