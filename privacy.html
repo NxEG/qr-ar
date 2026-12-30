@@ -10,7 +10,7 @@
 <meta name="theme-color" content="#1d4ed8">
 <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
 <script>/* data-theme هو مصدر الحقيقة: ?theme=dark|light بيفرض، وبعده الاختيار المحفوظ، وبعده تفضيل النظام (CSS) */
-try{var q=new URLSearchParams(location.search).get('theme');var t=(q==='dark'||q==='light')?q:localStorage.getItem('qr-ar-theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
+try{var q=new URLSearchParams(location.search).get('theme');var K='qr-ar-theme';try{var old=localStorage.getItem('theme');if(old!==null){localStorage.setItem(K,old);localStorage.removeItem('theme');}}catch(e){}var t=(q==='dark'||q==='light')?q:localStorage.getItem(K);if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
 <link rel="stylesheet" href="styles.css?v=4a4988a0">
 <meta property="og:type" content="website">
 <meta property="og:title" content="الخصوصية — مولّد أكواد QR">
