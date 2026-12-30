@@ -9,7 +9,8 @@
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon-180.png">
-<link rel="stylesheet" href="styles.css?v=6c59eaea">
+<script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
+<link rel="stylesheet" href="styles.css?v=7eef2d80">
 <link rel="canonical" href="https://nxeg.github.io/qr-ar/">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <meta property="og:type" content="website">
@@ -39,7 +40,8 @@
       <h1>مولّد أكواد QR</h1>
     </div>
     <p class="tag">اكتب المحتوى، واختار الشكل، ونزّل الكود. كله على جهازك.</p>
-  </header>
+    <button id="themeBtn" class="theme" type="button" aria-pressed="false">ليلي</button>
+</header>
 
   <main>
     <div class="tabs" role="tablist" aria-label="نوع المحتوى">
@@ -138,16 +140,22 @@
     <p class="note">كل حاجة بتتحسب جوه المتصفح. مفيش إرسال للسيرفر، ولا إعلانات، ولا حسابات. بعد أول فتحة بيفضل شغال بدون إنترنت.</p>
   </main>
 
-  <footer class="foot">
-    <p>مبني على مولّد أكواد QR مفتوح المصدر <span dir="ltr">qrcode-generator</span> (رخصة MIT). التفاصيل في <span dir="ltr">NOTICE.txt</span>.</p>
+    <section class="privacy" id="privacy" aria-labelledby="privacyTitle">
+    <h2 id="privacyTitle">الخصوصية</h2>
+    <p><b>التطبيق مابيجمعش بيانات · مابيبعتش حاجة لأي سيرفر · كل حاجة على جهازك · بلا حسابات ولا إعلانات.</b></p>
+    <p>مفيش تحليلات ولا خدمات خارجية. اللي بيتحفظ على جهازك: آخر إدخال والخيارات (المستوى والحجم والألوان) — وتقدر تمسحه من إعدادات المتصفح. <a href="privacy.html">التفاصيل</a></p>
+  </section>
+
+<footer class="foot">
+    <p><a href="privacy.html">الخصوصية</a> · مبني على مولّد أكواد QR مفتوح المصدر <span dir="ltr">qrcode-generator</span> (رخصة MIT). التفاصيل في <span dir="ltr">NOTICE.txt</span>.</p>
     <p class="tm">«QR Code» علامة مسجّلة لشركة DENSO WAVE INCORPORATED، ومفيش أي علاقة أو رعاية بينهم وبين التطبيق ده.</p>
   </footer>
 </div>
-<script src="vendor/qrcode.js?v=6c59eaea"></script>
-<script src="app.js?v=6c59eaea"></script>
+<script src="vendor/qrcode.js?v=7eef2d80"></script>
+<script src="app.js?v=7eef2d80"></script>
 <script>
   if ('serviceWorker' in navigator) {
-    window.addEventListener('load', function () { navigator.serviceWorker.register('sw.js?v=6c59eaea').catch(function () {}); });
+    window.addEventListener('load', function () { navigator.serviceWorker.register('sw.js?v=7eef2d80').catch(function () {}); });
   }
 </script>
 </body>

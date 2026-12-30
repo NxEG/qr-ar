@@ -3,6 +3,7 @@ var CACHE = 'qr-ar-v2';
 var ASSETS = [
   './',
   'index.html',
+  'privacy.html',
   'styles.css',
   'app.js',
   'vendor/qrcode.js',
