@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>مولّد أكواد QR — عربي، بدون إنترنت، بلا حساب</title>
+<meta name="description" content="ولّد كود QR من نص أو رابط أو شبكة واي فاي أو جهة اتصال أو رقم هاتف أو بريد، باختيار مستوى التصحيح والحجم واللون، ونزّله PNG أو SVG. يعمل بدون إنترنت وبلا حساب.">
+<meta name="theme-color" content="#1d4ed8">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon-180.png">
+<link rel="stylesheet" href="styles.css?v=6c59eaea">
+<link rel="canonical" href="https://nxeg.github.io/qr-ar/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="مولّد أكواد QR">
+<meta property="og:title" content="مولّد أكواد QR — عربي، بدون إنترنت، بلا حساب">
+<meta property="og:description" content="كود QR من نص أو رابط أو واي فاي أو جهة اتصال، بمستوى تصحيح وحجم ولون تختارهم، وتنزيل PNG أو SVG. بدون إنترنت وبلا حساب.">
+<meta property="og:url" content="https://nxeg.github.io/qr-ar/">
+<meta property="og:image" content="https://nxeg.github.io/qr-ar/assets/img/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="مولّد أكواد QR عربي يعمل بدون إنترنت">
+<meta property="og:locale" content="ar_EG">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="مولّد أكواد QR — عربي وبدون إنترنت">
+<meta name="twitter:description" content="نص أو رابط أو واي فاي أو جهة اتصال ← كود QR، بمستوى تصحيح وحجم ولون، وتنزيل PNG أو SVG.">
+<meta name="twitter:image" content="https://nxeg.github.io/qr-ar/assets/img/og.png">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"مولّد أكواد QR","alternateName":"QR AR","applicationCategory":"UtilitiesApplication","operatingSystem":"Web","browserRequirements":"requires JavaScript","inLanguage":"ar","url":"https://nxeg.github.io/qr-ar/","description":"مولّد أكواد QR عربي يعمل بدون إنترنت: نص أو رابط أو شبكة واي فاي أو جهة اتصال أو هاتف أو بريد، بمستوى تصحيح وحجم ولون، وتنزيل PNG أو SVG.","offers":{"@type":"Offer","price":"0","priceCurrency":"EGP"}}
+</script>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="top">
+    <div class="brand">
+      <img src="icons/icon.svg" alt="" width="34" height="34">
+      <h1>مولّد أكواد QR</h1>
+    </div>
+    <p class="tag">اكتب المحتوى، واختار الشكل، ونزّل الكود. كله على جهازك.</p>
+  </header>
+
+  <main>
+    <div class="tabs" role="tablist" aria-label="نوع المحتوى">
+      <button class="tab" role="tab" id="tab-text" aria-controls="panel-text" aria-selected="true" data-tab="text" type="button">نص أو رابط</button>
+      <button class="tab" role="tab" id="tab-wifi" aria-controls="panel-wifi" aria-selected="false" data-tab="wifi" type="button">واي فاي</button>
+      <button class="tab" role="tab" id="tab-card" aria-controls="panel-card" aria-selected="false" data-tab="card" type="button">جهة اتصال</button>
+      <button class="tab" role="tab" id="tab-phone" aria-controls="panel-phone" aria-selected="false" data-tab="phone" type="button">هاتف</button>
+      <button class="tab" role="tab" id="tab-mail" aria-controls="panel-mail" aria-selected="false" data-tab="mail" type="button">بريد</button>
+    </div>
+
+    <section id="panel-text" class="panel" role="tabpanel" aria-labelledby="tab-text">
+      <label class="field">
+        <span>النص أو الرابط</span>
+        <textarea id="in-text" rows="3" dir="auto" placeholder="مثال: https://example.com أو أي نص عربي"></textarea>
+      </label>
+    </section>
+
+    <section id="panel-wifi" class="panel" role="tabpanel" aria-labelledby="tab-wifi" hidden>
+      <label class="field">
+        <span>اسم الشبكة (SSID)</span>
+        <input id="in-ssid" type="text" dir="auto" placeholder="اسم الشبكة">
+      </label>
+      <label class="field">
+        <span>كلمة السر</span>
+        <input id="in-pass" type="text" dir="ltr" placeholder="كلمة سر الشبكة">
+      </label>
+      <label class="field">
+        <span>نوع الحماية</span>
+        <select id="in-wauth">
+          <option value="WPA">WPA / WPA2 / WPA3</option>
+          <option value="WEP">WEP</option>
+          <option value="nopass">بدون كلمة سر</option>
+        </select>
+      </label>
+      <label class="check"><input id="in-whidden" type="checkbox"> <span>الشبكة مخفية</span></label>
+    </section>
+
+    <section id="panel-card" class="panel" role="tabpanel" aria-labelledby="tab-card" hidden>
+      <label class="field"><span>الاسم</span><input id="in-name" type="text" dir="auto" placeholder="الاسم الكامل"></label>
+      <label class="field"><span>الهاتف</span><input id="in-ctel" type="tel" dir="ltr" placeholder="+20…"></label>
+      <label class="field"><span>البريد</span><input id="in-cemail" type="email" dir="ltr" placeholder="name@example.com"></label>
+      <label class="field"><span>الجهة / الشركة</span><input id="in-corg" type="text" dir="auto" placeholder="اسم الشركة (اختياري)"></label>
+    </section>
+
+    <section id="panel-phone" class="panel" role="tabpanel" aria-labelledby="tab-phone" hidden>
+      <label class="field"><span>رقم الهاتف</span><input id="in-tel" type="tel" dir="ltr" placeholder="+201234567890"></label>
+      <label class="field"><span>نص رسالة قصيرة (اختياري)</span><textarea id="in-sms" rows="2" dir="auto" placeholder="لو كتبت نص، الكود هيفتح رسالة جاهزة"></textarea></label>
+    </section>
+
+    <section id="panel-mail" class="panel" role="tabpanel" aria-labelledby="tab-mail" hidden>
+      <label class="field"><span>إلى</span><input id="in-to" type="email" dir="ltr" placeholder="name@example.com"></label>
+      <label class="field"><span>الموضوع</span><input id="in-subj" type="text" dir="auto" placeholder="اختياري"></label>
+      <label class="field"><span>النص</span><textarea id="in-body" rows="2" dir="auto" placeholder="اختياري"></textarea></label>
+    </section>
+
+    <section class="preview" aria-label="معاينة الكود">
+      <canvas id="qr" width="320" height="320" aria-label="كود QR للمحتوى المكتوب"></canvas>
+      <p id="status" class="status" aria-live="polite">اكتب حاجة فوق عشان يظهر الكود.</p>
+    </section>
+
+    <section class="opts" aria-label="خيارات الكود">
+      <label class="field">
+        <span>مستوى التصحيح</span>
+        <select id="opt-ecc">
+          <option value="L">L — ٧٪</option>
+          <option value="M" selected>M — ١٥٪</option>
+          <option value="Q">Q — ٢٥٪</option>
+          <option value="H">H — ٣٠٪</option>
+        </select>
+      </label>
+      <label class="field">
+        <span>حجم التنزيل</span>
+        <select id="opt-size">
+          <option value="256">٢٥٦ بكسل</option>
+          <option value="512" selected>٥١٢ بكسل</option>
+          <option value="1024">١٠٢٤ بكسل</option>
+        </select>
+      </label>
+      <label class="field color">
+        <span>لون الكود</span>
+        <input id="opt-fg" type="color" value="#0b1220">
+      </label>
+      <label class="field color">
+        <span>الخلفية</span>
+        <input id="opt-bg" type="color" value="#ffffff">
+      </label>
+      <label class="check"><input id="opt-margin" type="checkbox" checked> <span>هامش أبيض حوالين الكود</span></label>
+    </section>
+
+    <div class="actions">
+      <button id="dl-png" class="btn primary" type="button">تنزيل PNG</button>
+      <button id="dl-svg" class="btn" type="button">تنزيل SVG</button>
+      <button id="print" class="btn" type="button">طباعة</button>
+    </div>
+
+    <p class="note">كل حاجة بتتحسب جوه المتصفح. مفيش إرسال للسيرفر، ولا إعلانات، ولا حسابات. بعد أول فتحة بيفضل شغال بدون إنترنت.</p>
+  </main>
+
+  <footer class="foot">
+    <p>مبني على مولّد أكواد QR مفتوح المصدر <span dir="ltr">qrcode-generator</span> (رخصة MIT). التفاصيل في <span dir="ltr">NOTICE.txt</span>.</p>
+    <p class="tm">«QR Code» علامة مسجّلة لشركة DENSO WAVE INCORPORATED، ومفيش أي علاقة أو رعاية بينهم وبين التطبيق ده.</p>
+  </footer>
+</div>
+<script src="vendor/qrcode.js?v=6c59eaea"></script>
+<script src="app.js?v=6c59eaea"></script>
+<script>
+  if ('serviceWorker' in navigator) {
+    window.addEventListener('load', function () { navigator.serviceWorker.register('sw.js?v=6c59eaea').catch(function () {}); });
+  }
+</script>
+</body>
+</html>
