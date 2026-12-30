@@ -10,8 +10,8 @@
 <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon-180.png">
 <script>/* data-theme هو مصدر الحقيقة: ?theme=dark|light بيفرض، وبعده الاختيار المحفوظ، وبعده تفضيل النظام (CSS) */
-try{var q=new URLSearchParams(location.search).get('theme');var t=(q==='dark'||q==='light')?q:localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
-<link rel="stylesheet" href="styles.css?v=8b332de9">
+try{var q=new URLSearchParams(location.search).get('theme');var t=(q==='dark'||q==='light')?q:localStorage.getItem('qr-ar-theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
+<link rel="stylesheet" href="styles.css?v=4a4988a0">
 <link rel="canonical" href="https://nxeg.github.io/qr-ar/">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <meta property="og:type" content="website">
@@ -152,11 +152,11 @@ try{var q=new URLSearchParams(location.search).get('theme');var t=(q==='dark'||q
     <p class="tm">«QR Code» علامة مسجّلة لشركة DENSO WAVE INCORPORATED، ومفيش أي علاقة أو رعاية بينهم وبين التطبيق ده.</p>
   </footer>
 </div>
-<script src="vendor/qrcode.js?v=8b332de9"></script>
-<script src="app.js?v=8b332de9"></script>
+<script src="vendor/qrcode.js?v=4a4988a0"></script>
+<script src="app.js?v=4a4988a0"></script>
 <script>
   if ('serviceWorker' in navigator) {
-    window.addEventListener('load', function () { navigator.serviceWorker.register('sw.js?v=8b332de9').catch(function () {}); });
+    window.addEventListener('load', function () { navigator.serviceWorker.register('sw.js?v=4a4988a0').catch(function () {}); });
   }
 </script>
 </body>

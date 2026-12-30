@@ -343,7 +343,7 @@
   btn.addEventListener('click', function () {
     var next = isDark() ? 'light' : 'dark';
     root.dataset.theme = next;
-    try { localStorage.setItem('theme', next); } catch (e) {}
+    try { localStorage.setItem('qr-ar-theme', next); } catch (e) {}
     /* لو ?theme= موجود، نحدّثه عشان الـreload مايرجعش للقيمة القديمة */
     try {
       if (new URLSearchParams(location.search).has('theme')) {
